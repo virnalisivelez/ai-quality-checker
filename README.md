@@ -1,7 +1,5 @@
-![AI Quality Checker](../../covers/github-banner-github-ai-quality-checker.png)
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![COCÓ](https://img.shields.io/badge/by-COC%C3%93-ff6b35?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iI2ZmNmIzNSIvPjwvc3ZnPg==)](https://virnalisi.gumroad.com/l/ai-quality-checker)
+[![COCÓ](https://img.shields.io/badge/by-COC%C3%93-ff6b35?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iI2ZmNmIzNSIvPjwvc3ZnPg==)](https://goodstories.gumroad.com/l/ai-quality-checker)
 [![Prompts](https://img.shields.io/badge/free%20prompts-5%20of%2035-blue)]()
 
 # AI Output Quality Checker — Free Starter Kit
@@ -94,7 +92,7 @@ The complete **AI Output Quality Checker** includes:
 - [x] **Chaining guide** — how to run multiple review prompts in sequence for high-stakes output
 - [x] Priority prompt updates as models evolve
 
-**[$12.99 on Gumroad →](https://virnalisi.gumroad.com/l/ai-quality-checker)**
+**[$12.99 on Gumroad →](https://goodstories.gumroad.com/l/ai-quality-checker)**
 
 ---
 
@@ -108,7 +106,7 @@ Run a quality check right now without downloading anything.
 
 ## About
 
-**By [COCÓ](https://virnalisi.gumroad.com/) — Smart Tools & Products | Good Stories LLC**
+**By [COCÓ](https://goodstories.gumroad.com/) — Smart Tools & Products | Good Stories LLC**
 
 COCÓ builds practical AI tools for professionals who use AI daily and need their output to be reliable. We focus on the gap between generating AI content and shipping it with confidence.
 
@@ -120,4 +118,4 @@ This free starter kit is released under the [MIT License](LICENSE).
 
 Copyright 2026 Good Stories LLC. See [LICENSE](LICENSE) for details.
 
-The free prompts in this repository may be used, modified, and shared freely. The full 35-prompt pack is a separate commercial product available on [Gumroad](https://virnalisi.gumroad.com/l/ai-quality-checker).
+The free prompts in this repository may be used, modified, and shared freely. The full 35-prompt pack is a separate commercial product available on [Gumroad](https://goodstories.gumroad.com/l/ai-quality-checker).
